@@ -110,7 +110,7 @@ To run reliably inside free-tier cloud servers (`512 MB RAM` limit, CPU-only), t
 The trained ONNX model is already included at `models/mobilenetv3_large_taco_clean.onnx`.
 
 ```bash
-git clone https://github.com/<your-username>/TACO-Clean-Dataset.git
+git clone https://github.com/ezgiycel28/TACO-Clean-Dataset.git
 cd TACO-Clean-Dataset
 pip install onnxruntime pillow numpy
 
