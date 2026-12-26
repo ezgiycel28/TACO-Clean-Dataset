@@ -1,0 +1,66 @@
+{
+    "mobilenet_v3_large": {
+        "model_name": "mobilenet_v3_large",
+        "best_metrics": {
+            "accuracy": 96.51,
+            "precision": 94.04,
+            "recall": 100.0,
+            "f1": 96.93,
+            "tp": 300,
+            "tn": 225,
+            "fp": 19,
+            "fn": 0
+        },
+        "latency_gpu_ms": 19.8,
+        "model_size_mb": 16.2,
+        "total_train_time_sec": 260.8
+    },
+    "resnet18": {
+        "model_name": "resnet18",
+        "best_metrics": {
+            "accuracy": 95.22,
+            "precision": 93.08,
+            "recall": 98.67,
+            "f1": 95.79,
+            "tp": 296,
+            "tn": 222,
+            "fp": 22,
+            "fn": 4
+        },
+        "latency_gpu_ms": 6.5,
+        "model_size_mb": 42.7,
+        "total_train_time_sec": 286.1
+    },
+    "efficientnet_b0": {
+        "model_name": "efficientnet_b0",
+        "best_metrics": {
+            "accuracy": 97.06,
+            "precision": 95.81,
+            "recall": 99.0,
+            "f1": 97.38,
+            "tp": 297,
+            "tn": 231,
+            "fp": 13,
+            "fn": 3
+        },
+        "latency_gpu_ms": 30.9,
+        "model_size_mb": 15.6,
+        "total_train_time_sec": 342.6
+    },
+    "convnext_tiny": {
+        "model_name": "convnext_tiny",
+        "best_metrics": {
+            "accuracy": 99.26,
+            "precision": 98.68,
+            "recall": 100.0,
+            "f1": 99.34,
+            "tp": 300,
+            "tn": 240,
+            "fp": 4,
+            "fn": 0
+        },
+        "latency_gpu_ms": 18.0,
+        "model_size_mb": 106.2,
+        "total_train_time_sec": 6794.0
+    }
+}
