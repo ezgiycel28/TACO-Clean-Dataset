@@ -1,0 +1,2719 @@
+filepath,split,class_name,label,source
+train/clean/clean_00001.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00002.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00003.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00004.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00006.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00007.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00008.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00009.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00202.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_00648.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00014.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00016.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00017.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00018.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00019.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00021.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00022.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00023.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00024.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00026.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00027.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00028.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00029.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00031.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00032.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00033.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00034.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00037.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00038.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00039.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00041.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00042.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00043.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00044.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00046.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00047.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00048.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00049.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00051.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00053.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00054.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00056.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00057.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00058.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00059.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00062.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00063.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00064.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00066.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00067.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00068.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00069.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00071.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00072.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00073.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00074.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00076.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00077.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00078.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00079.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00081.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00082.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00083.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00084.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00088.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00089.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00091.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00092.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00093.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00096.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00097.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00098.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00099.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00101.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00102.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00104.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00106.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00107.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00108.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00109.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00111.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00112.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00113.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00114.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00116.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00117.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00118.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00119.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00122.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00123.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00124.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00126.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00127.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00129.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00131.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00133.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00136.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00137.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00138.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00139.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00141.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00142.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00143.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00146.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00147.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00148.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00149.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00151.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00152.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00153.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00154.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00156.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00157.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00158.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00159.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00162.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00164.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00167.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00168.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00169.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00171.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00172.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00173.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00174.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00176.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00177.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00178.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00179.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00181.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00182.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00183.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00184.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00186.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00187.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00188.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00189.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00191.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00192.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00193.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00194.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00196.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00197.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00198.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00199.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00201.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00202.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00203.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00204.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00206.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00207.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00208.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00209.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00211.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00212.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00213.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00214.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00216.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00217.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00218.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00219.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00221.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00222.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00223.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00224.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00226.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00227.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00228.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00229.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00231.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00232.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00233.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00234.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00236.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00237.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00238.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00239.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00241.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00242.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00243.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00246.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00247.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00248.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00249.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00251.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00252.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00253.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00254.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00256.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00257.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00258.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00259.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00261.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00262.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00263.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00264.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00266.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00267.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00268.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00269.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00271.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00272.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00273.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00274.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00276.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00277.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00278.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00279.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00281.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00282.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00283.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00284.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00286.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00287.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00288.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00289.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00291.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00292.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00293.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00294.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00296.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00297.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00298.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00299.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00301.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00302.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00303.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00304.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00306.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00307.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00308.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00309.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00311.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00312.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00313.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00314.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00316.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00317.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00318.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00319.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00321.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00322.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00323.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00324.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00326.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00327.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00328.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00329.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00331.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00332.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00333.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00334.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00336.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00337.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00338.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00339.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00341.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00342.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00343.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00344.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00346.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00347.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00348.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00349.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00351.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00352.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00353.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00354.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00356.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00357.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00358.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00359.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00361.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00362.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00363.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00364.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00366.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00367.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00368.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00369.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00371.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00372.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00373.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00374.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00376.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00377.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00378.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00379.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00381.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00382.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00383.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00384.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00386.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00387.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00388.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00389.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00391.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00392.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00393.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00394.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00396.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00397.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00398.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00399.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00401.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00402.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00403.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00404.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00406.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00407.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00408.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00409.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00411.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00412.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00413.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00414.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00416.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00417.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00418.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00419.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00421.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00422.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00423.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00424.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00426.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00427.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00428.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00429.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00431.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00432.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00433.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00434.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00436.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00437.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00438.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00439.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00441.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00442.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00443.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00444.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00446.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00447.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00448.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00449.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00451.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00452.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00453.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00454.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00456.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00457.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00458.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00459.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00461.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00462.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00463.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00464.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00466.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00467.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00468.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00469.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00471.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00472.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00473.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00474.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00476.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00477.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00478.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00479.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00481.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00482.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00483.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00484.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00486.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00487.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00488.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00489.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00491.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00492.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00493.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00494.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00496.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00497.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00498.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00499.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00501.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00502.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00503.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00504.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00506.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00507.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00508.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00509.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00511.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00512.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00513.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00514.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00516.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00517.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00518.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00519.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00521.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00522.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00523.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00524.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00526.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00527.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00528.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00529.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00531.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00532.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00533.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00534.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00536.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00537.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00538.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00539.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00541.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00542.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00543.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00544.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00546.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00547.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00548.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00549.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00551.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00552.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00553.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00554.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00556.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00557.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00558.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00559.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00561.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00562.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00563.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00564.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00566.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00567.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00568.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00569.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00571.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00572.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00573.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00574.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00576.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00578.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00579.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00581.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00582.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00583.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00584.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00586.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00587.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00588.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00589.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00591.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00592.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00593.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00594.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00596.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00597.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00598.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00599.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00601.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00602.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00603.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00604.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00606.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00608.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00609.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00611.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00612.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00613.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00614.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00616.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00617.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00618.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00619.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00621.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00622.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00623.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00624.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00626.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00627.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00628.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00629.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00631.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00632.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00633.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00634.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00636.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00637.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00638.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00639.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00641.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00642.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00643.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00644.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00646.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00647.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00648.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00649.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00651.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00652.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00653.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00654.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00656.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00657.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00658.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00659.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00661.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00662.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00663.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00664.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00666.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00667.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00668.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00669.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00671.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00672.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00673.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00674.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00676.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00677.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00678.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00679.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00681.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00682.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00683.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00684.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00686.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00687.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00688.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00689.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00691.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00692.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00693.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00694.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00696.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00697.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00698.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00699.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00701.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00702.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00703.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00704.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00706.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00707.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00708.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00709.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00711.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00712.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00713.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00714.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00716.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00717.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00718.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00719.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00721.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00722.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00723.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00724.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00726.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00727.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00728.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00729.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00731.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00732.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00733.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00734.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00736.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00737.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00738.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00739.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00741.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00742.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00743.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00744.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00746.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00747.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00748.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00749.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00751.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00752.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00753.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00754.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00756.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00757.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00758.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00759.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00761.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00762.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00763.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00764.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00766.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00767.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00768.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00769.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00771.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00772.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00773.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00774.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00776.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00777.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00778.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00779.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00781.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00782.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00783.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00784.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00786.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00787.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00788.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00789.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00791.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00792.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00793.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00794.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00796.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00797.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00798.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00799.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00801.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00802.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00803.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00804.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00806.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00807.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00808.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00809.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00811.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00812.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00813.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00814.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00816.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00817.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00818.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00819.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00821.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00822.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00823.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00824.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00826.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00827.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00828.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00829.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00831.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00832.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00833.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00834.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00836.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00837.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00838.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00839.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00841.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00843.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00844.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00846.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00847.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00848.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00849.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00851.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00852.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00853.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00854.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00856.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00857.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00858.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00859.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00861.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00862.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00863.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00864.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00866.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00867.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00868.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00869.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00871.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00872.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00873.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00874.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00876.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00877.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00878.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00879.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00881.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00882.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00883.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00884.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00886.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00888.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00889.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00891.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00892.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00893.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00894.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00896.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00897.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00898.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00899.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00901.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00902.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00903.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00904.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00906.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00907.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00908.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00909.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00911.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00912.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00913.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00914.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00916.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00917.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00918.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00919.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00921.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00922.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00923.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00924.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00926.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00927.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00928.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00929.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00931.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00932.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00933.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00934.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00936.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00937.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00938.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00939.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00941.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00942.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00943.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00944.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00946.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00947.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00948.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00949.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00951.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00952.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00953.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00954.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00956.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00957.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00958.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00959.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00961.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00962.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00963.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00964.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00966.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00967.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00968.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00969.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00971.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00972.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00973.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00974.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00976.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00977.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00978.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00979.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00981.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00982.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00983.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00984.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00986.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00987.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00988.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00989.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00991.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00992.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00993.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00994.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00996.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00997.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00998.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_00999.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01001.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01002.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01003.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01004.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01006.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01007.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01008.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01009.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01011.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01012.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01013.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01014.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01016.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01017.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01018.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01019.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01021.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01022.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01023.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01024.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01026.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01027.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01028.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01029.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01031.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01032.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01033.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01034.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01036.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01037.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01038.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01039.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01041.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01042.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01043.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01044.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01046.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01047.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01048.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01049.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01051.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01052.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01053.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01054.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01056.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01057.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01058.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01059.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01061.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01062.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01063.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01064.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01066.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01067.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01068.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01069.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01071.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01072.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01073.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01074.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01076.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01077.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01078.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01079.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01081.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01082.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01083.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01084.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01086.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01087.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01088.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01089.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01091.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01092.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01093.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01094.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01096.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01097.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01098.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01099.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01101.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01102.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01103.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01104.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01106.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01107.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01108.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01109.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01111.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01112.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01113.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01114.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01116.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01117.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01118.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01119.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01121.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01122.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01123.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01124.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01126.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01127.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01128.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01129.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01131.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01132.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01133.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01134.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01136.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01137.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01138.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01139.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01141.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01146.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01147.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01148.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01149.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01151.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01152.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01153.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01154.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01156.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01157.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01158.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01159.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01161.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01162.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01163.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01164.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01167.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01168.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01169.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01171.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01172.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01173.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01174.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01176.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01177.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01178.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01179.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01181.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01182.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01183.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01184.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01186.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01188.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01189.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01191.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01192.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01193.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01194.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01196.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01197.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01199.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01201.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01202.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01204.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01206.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01207.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01208.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01209.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01211.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01212.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01213.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01214.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01216.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01217.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01218.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01219.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01221.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01222.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01223.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01224.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01226.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01228.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01229.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01231.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01232.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01233.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01234.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01236.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01237.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01238.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01239.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01241.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01242.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01243.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01244.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01246.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01247.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01248.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01249.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01251.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01252.jpg,train,clean,0,Wikimedia Commons (CC)
+train/clean/clean_train_01253.jpg,train,clean,0,Wikimedia Commons (CC)
+train/waste/batch_10_000000.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000010.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000016.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000036.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000056.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000063.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000068.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000075.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000084.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000086.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000087.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000091.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000093.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_10_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000010.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000036.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000037.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000045.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000062.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000063.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000068.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000075.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000085.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000087.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000088.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000090.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000092.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000093.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000097.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_11_000099.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000000.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000010.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000045.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000056.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000062.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000063.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000068.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000075.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000084.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000085.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000086.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000090.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000093.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000097.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_12_000099.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000000.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000016.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000045.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000062.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000063.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000084.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000085.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000087.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000088.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000090.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000091.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000093.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000097.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_13_000099.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000016.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000036.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000056.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000063.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000075.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000084.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000085.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000086.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000087.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000088.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000090.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000092.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000093.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000097.jpg,train,waste,1,TACO Dataset
+train/waste/batch_14_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000016.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000036.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000056.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000066.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000068.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_15_000084.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000000.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000010.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000045.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_1_000062.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000067.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000070.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000071.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000072.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000074.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000079.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000081.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000084.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000085.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000086.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000087.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000090.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000091.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000093.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000096.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000098.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000099.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000100.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000101.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000102.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000104.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000105.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000106.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000107.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000108.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000111.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000115.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000117.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000118.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000120.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000121.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000124.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000127.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000128.JPG,train,waste,1,TACO Dataset
+train/waste/batch_1_000129.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000000.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000001.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000003.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000006.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000007.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000009.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000012.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000014.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000015.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000016.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000017.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000018.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000019.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000020.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000022.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000023.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000024.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000025.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000026.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000027.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000029.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000030.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000031.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000032.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000033.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000034.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000035.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000037.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000038.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000039.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000040.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000041.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000044.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000047.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000049.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000050.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000051.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000053.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000056.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000057.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000058.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000061.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000063.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000069.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000070.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000071.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000072.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000074.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000075.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000077.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000080.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000081.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000082.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000083.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000084.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000089.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000090.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000091.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000093.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_2_000096.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4854.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4855.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4857.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4859.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4860.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4862.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4865.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4868.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4874.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4875.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4876.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4877.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4878.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4879.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4881.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4883.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4887.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4889.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4893.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4895.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4897.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4898.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4901.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4902.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4907.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4911.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4913.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4914.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4916.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4917.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4919.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4921.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4922.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4924.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4928.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4929.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4932.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4936.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4939.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4948.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4950.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4961.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4963.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4964.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4965.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4966.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4971.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4972.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4977.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4978.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4980.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4992.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4994.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4997.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_4998.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5002.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5003.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5037.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5039.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5040.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5041.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5043.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5044.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5045.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5046.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5049.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5050.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5053.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5054.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5061.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5063.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5066.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5067.JPG,train,waste,1,TACO Dataset
+train/waste/batch_3_IMG_5068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000000.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000002.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000004.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000005.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000006.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000007.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000009.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000010.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000011.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000012.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000013.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000014.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000015.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000018.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000019.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000020.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000021.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000022.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000023.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000026.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000027.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000028.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000029.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000031.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000032.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000034.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000035.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000039.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000040.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000041.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000043.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000045.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000046.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000047.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000049.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000053.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000054.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000057.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000058.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000059.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000062.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000066.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000067.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000069.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000070.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000074.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000077.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000079.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000082.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000083.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000084.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000085.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000086.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000087.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000089.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000096.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000097.JPG,train,waste,1,TACO Dataset
+train/waste/batch_4_000098.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000000.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000001.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000002.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000004.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000006.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000007.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000008.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000009.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000011.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000012.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000013.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000014.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000015.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000016.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000017.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000018.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000019.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000020.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000021.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000023.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000024.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000025.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000026.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000027.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000028.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000029.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000030.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000035.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000037.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000039.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000040.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000041.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000043.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000045.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000046.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000047.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000050.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000051.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000054.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000056.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000057.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000058.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000059.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000060.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000061.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000063.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000067.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000069.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000070.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000071.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000072.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000074.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000079.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000081.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000082.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000084.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000085.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000086.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000089.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000090.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000091.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000093.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000097.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000098.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000099.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000100.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000101.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000102.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000104.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000105.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000106.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000107.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000108.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000110.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000111.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000112.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000113.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000114.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000115.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000116.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000117.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000118.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000119.JPG,train,waste,1,TACO Dataset
+train/waste/batch_5_000120.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000000.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000001.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000002.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000003.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000006.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000007.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000009.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000010.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000013.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000014.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000015.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000018.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000019.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000021.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000022.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000023.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000024.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000027.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000028.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000029.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000033.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000034.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000037.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000039.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000040.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000041.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000043.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000046.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000047.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000049.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000050.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000051.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000053.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000057.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000058.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000060.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000061.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000064.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000066.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000069.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000071.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000072.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000074.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000075.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000077.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000078.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000080.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000082.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000083.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000085.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000086.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000087.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000089.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000090.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000091.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000096.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000097.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000098.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000099.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000100.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000102.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000103.JPG,train,waste,1,TACO Dataset
+train/waste/batch_6_000104.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000000.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000001.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000002.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000003.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000004.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000005.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000006.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000010.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000012.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000013.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000014.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000016.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000017.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000018.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000019.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000020.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000021.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000022.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000023.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000025.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000030.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000031.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000033.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000034.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000035.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000036.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000042.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000043.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000045.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000047.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000048.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000049.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000050.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000051.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000052.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000053.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000054.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000055.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000058.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000060.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000062.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000063.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000065.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000066.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000067.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000068.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000069.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000071.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000072.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000073.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000076.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000077.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000078.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000079.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000080.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000082.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000083.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000084.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000085.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000088.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000089.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000090.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000091.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000092.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000093.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000094.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000095.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000096.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000098.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000100.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000101.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000103.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000104.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000106.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000108.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000111.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000112.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000113.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000114.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000115.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000117.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000118.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000121.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000123.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000124.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000125.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000126.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000128.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000131.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000132.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000133.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000134.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000135.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000136.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000137.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000138.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000139.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000140.JPG,train,waste,1,TACO Dataset
+train/waste/batch_7_000142.JPG,train,waste,1,TACO Dataset
+train/waste/batch_8_000002.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000004.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000014.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000015.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000017.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000019.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000029.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000036.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000037.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000045.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000048.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000055.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000056.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000062.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000068.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000071.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000077.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000078.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000082.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000086.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000087.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000088.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000090.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000091.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000092.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000095.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_8_000098.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000000.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000001.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000003.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000005.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000006.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000007.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000008.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000009.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000010.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000011.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000012.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000013.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000016.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000018.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000020.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000021.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000022.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000023.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000024.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000025.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000026.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000027.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000028.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000030.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000031.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000032.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000033.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000034.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000035.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000037.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000038.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000039.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000040.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000041.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000042.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000043.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000044.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000046.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000047.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000049.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000050.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000051.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000052.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000053.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000054.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000057.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000058.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000059.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000060.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000061.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000064.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000065.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000067.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000069.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000070.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000072.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000073.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000074.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000075.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000076.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000079.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000080.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000081.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000083.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000085.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000088.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000089.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000091.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000094.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000096.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000097.jpg,train,waste,1,TACO Dataset
+train/waste/batch_9_000099.jpg,train,waste,1,TACO Dataset
+val/clean/clean_00000.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_00005.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_00010.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_00055.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00015.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00020.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00030.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00035.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00040.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00045.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00050.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00060.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00070.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00075.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00080.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00085.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00090.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00095.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00100.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00105.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00110.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00115.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00120.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00125.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00135.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00140.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00145.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00150.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00160.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00165.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00170.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00175.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00180.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00185.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00190.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00195.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00200.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00205.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00210.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00215.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00220.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00225.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00230.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00235.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00240.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00245.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00250.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00255.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00260.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00265.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00270.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00275.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00280.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00285.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00290.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00295.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00300.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00305.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00310.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00315.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00320.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00325.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00330.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00335.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00340.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00345.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00350.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00355.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00360.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00365.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00370.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00375.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00380.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00385.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00390.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00395.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00400.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00405.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00410.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00415.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00420.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00425.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00430.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00435.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00440.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00445.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00450.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00455.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00460.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00465.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00470.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00475.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00480.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00485.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00490.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00495.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00500.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00505.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00510.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00515.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00520.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00525.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00530.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00540.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00545.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00550.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00555.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00560.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00565.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00570.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00575.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00580.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00585.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00590.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00595.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00600.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00605.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00610.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00615.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00620.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00625.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00630.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00635.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00640.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00645.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00650.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00655.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00660.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00665.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00670.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00675.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00680.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00685.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00690.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00695.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00700.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00705.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00710.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00715.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00720.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00725.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00730.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00735.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00740.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00745.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00750.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00755.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00760.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00765.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00770.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00775.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00780.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00785.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00790.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00795.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00800.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00805.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00810.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00815.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00820.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00825.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00830.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00835.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00840.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00845.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00850.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00855.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00860.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00865.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00870.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00875.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00880.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00885.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00890.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00895.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00900.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00905.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00910.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00915.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00920.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00925.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00930.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00935.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00940.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00945.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00950.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00955.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00960.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00965.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00970.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00975.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00980.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00985.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00990.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_00995.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01000.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01005.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01010.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01015.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01020.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01025.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01030.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01035.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01040.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01045.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01050.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01055.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01060.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01065.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01070.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01075.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01080.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01085.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01090.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01095.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01100.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01105.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01110.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01115.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01120.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01125.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01130.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01135.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01140.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01145.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01150.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01155.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01160.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01165.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01170.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01175.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01180.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01185.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01195.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01205.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01210.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01215.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01220.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01225.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01230.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01235.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01240.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01245.jpg,val,clean,0,Wikimedia Commons (CC)
+val/clean/clean_val_01250.jpg,val,clean,0,Wikimedia Commons (CC)
+val/waste/batch_10_000002.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000009.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000013.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000017.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000018.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000019.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000023.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000029.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000030.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000034.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000040.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000041.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000044.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000045.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000053.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000060.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000062.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000074.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000077.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000085.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000088.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000090.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000092.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000097.jpg,val,waste,1,TACO Dataset
+val/waste/batch_10_000099.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000000.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000005.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000008.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000016.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000022.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000023.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000027.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000028.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000033.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000046.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000054.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000056.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000061.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000069.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000082.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000084.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000086.jpg,val,waste,1,TACO Dataset
+val/waste/batch_11_000091.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000012.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000016.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000017.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000022.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000025.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000026.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000029.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000032.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000033.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000036.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000039.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000049.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000064.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000074.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000087.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000088.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000091.jpg,val,waste,1,TACO Dataset
+val/waste/batch_12_000092.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000006.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000010.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000028.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000031.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000032.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000034.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000036.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000039.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000044.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000046.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000048.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000050.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000056.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000059.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000065.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000067.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000068.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000070.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000075.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000083.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000086.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000089.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000092.jpg,val,waste,1,TACO Dataset
+val/waste/batch_13_000096.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000000.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000004.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000006.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000008.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000010.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000013.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000038.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000040.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000041.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000042.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000045.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000047.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000051.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000062.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000068.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000069.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000083.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000091.jpg,val,waste,1,TACO Dataset
+val/waste/batch_14_000099.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000000.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000006.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000010.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000028.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000043.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000045.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000062.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000063.jpg,val,waste,1,TACO Dataset
+val/waste/batch_15_000075.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000001.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000005.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000007.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000015.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000016.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000027.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000037.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000050.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000056.jpg,val,waste,1,TACO Dataset
+val/waste/batch_1_000066.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000069.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000078.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000082.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000083.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000110.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000119.JPG,val,waste,1,TACO Dataset
+val/waste/batch_1_000122.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000005.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000008.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000010.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000013.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000021.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000043.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000046.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000054.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000059.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000060.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000062.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000067.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000079.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000085.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000086.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000097.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000098.JPG,val,waste,1,TACO Dataset
+val/waste/batch_2_000099.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4852.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4856.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4869.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4891.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4915.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4926.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4934.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4941.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4967.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4969.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_4996.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_5051.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_5056.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_5057.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_5058.JPG,val,waste,1,TACO Dataset
+val/waste/batch_3_IMG_5060.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000003.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000008.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000016.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000025.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000037.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000050.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000051.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000056.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000060.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000061.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000063.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000071.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000072.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000080.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000081.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000090.JPG,val,waste,1,TACO Dataset
+val/waste/batch_4_000093.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000005.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000010.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000022.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000031.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000033.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000034.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000038.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000049.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000062.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000066.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000075.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000083.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000087.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000096.JPG,val,waste,1,TACO Dataset
+val/waste/batch_5_000103.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000005.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000008.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000011.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000017.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000020.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000025.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000026.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000031.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000032.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000035.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000038.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000045.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000054.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000056.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000059.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000062.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000063.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000068.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000070.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000079.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000093.JPG,val,waste,1,TACO Dataset
+val/waste/batch_6_000101.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000008.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000011.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000015.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000024.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000029.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000037.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000038.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000039.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000044.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000056.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000057.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000064.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000070.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000075.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000081.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000086.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000087.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000097.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000102.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000107.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000109.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000110.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000119.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000120.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000122.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000127.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000129.JPG,val,waste,1,TACO Dataset
+val/waste/batch_7_000141.JPG,val,waste,1,TACO Dataset
+val/waste/batch_8_000000.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000001.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000008.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000009.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000010.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000012.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000016.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000027.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000030.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000038.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000042.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000054.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000063.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000066.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000072.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000075.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000084.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000085.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000093.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000097.jpg,val,waste,1,TACO Dataset
+val/waste/batch_8_000099.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000002.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000004.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000014.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000015.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000017.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000019.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000029.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000036.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000045.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000048.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000055.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000056.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000062.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000063.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000066.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000068.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000071.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000077.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000078.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000082.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000084.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000086.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000087.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000090.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000092.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000093.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000095.jpg,val,waste,1,TACO Dataset
+val/waste/batch_9_000098.jpg,val,waste,1,TACO Dataset
